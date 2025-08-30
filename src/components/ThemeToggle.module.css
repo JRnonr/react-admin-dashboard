@@ -1,0 +1,27 @@
+.themeToggleBtn {
+  color: var(--color-text-primary);
+  border: none;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius-md);
+  transition: var(--transition-fast);
+  background: transparent;
+}
+
+.themeToggleBtn:hover {
+  background-color: var(--color-background-light);
+  color: var(--color-primary);
+}
+
+.themeToggleBtn:active {
+  background-color: var(--color-border-light);
+}
+
+/* 深色模式下的悬停效果 */
+[data-theme="dark"] .themeToggleBtn:hover {
+  background-color: var(--color-background-light);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .themeToggleBtn:active {
+  background-color: var(--color-border);
+} 

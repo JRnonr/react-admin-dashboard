@@ -1,0 +1,36 @@
+.globalSearchContainer {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+}
+
+.searchResultsCard,
+.searchHistoryCard {
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--border-radius-md);
+  margin-top: var(--spacing-xs);
+}
+
+.searchResultItem:hover {
+  background-color: var(--color-background);
+  border-radius: var(--border-radius-sm);
+}
+
+.historyItem:hover {
+  background-color: var(--color-background);
+  border-radius: var(--border-radius-sm);
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .globalSearchContainer {
+    max-width: 100%;
+  }
+  
+  .searchResultsCard,
+  .searchHistoryCard {
+    margin-top: 2px;
+  }
+} 
